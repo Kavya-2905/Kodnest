@@ -1,0 +1,11 @@
+{
+  "name": "@kodnest/modules",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
